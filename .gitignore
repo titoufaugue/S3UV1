@@ -9,3 +9,4 @@ logs/
 *.duckdb
 polaris/deployment/charts/
 warehouse/**/data/
+lab_hop/hop-project/data/
